@@ -2,6 +2,8 @@ import Image from 'next/image'
 
 
 import img from '../public/profile.png'
+import Image from 'next/image'
+
 const Skill = ({ children }) => (
     <li className="bg-white/5 border border-white/5 rounded-md px-3 py-2">{children}</li>
 )
@@ -13,7 +15,7 @@ export default function Home() {
                 <header className="flex items-center gap-6 mb-8">
                     <div className="w-28 h-28 rounded-full bg-slate-700 flex items-center justify-center text-2xl font-semibold">
                         <Image
-                            src={img}
+                            src="/profile.png"
                             alt="Dr. Hasnain Sikandar"
                             width={100}
                             height={100}
@@ -68,7 +70,9 @@ export default function Home() {
 
                 <section className="mb-8">
                     <h2 className="text-2xl font-semibold mb-3">Contact</h2>
-                    <p className="text-slate-300">For professional inquiries, referrals, or collaborations, you can contact me via email: <span className="font-medium">s20755753@gmail.com</span></p>
+                    <p className="text-slate-300">For professional inquiries, referrals, or collaborations, you can contact me via email: <a href='mailto:s207557553@gmail.com' className="font-medium" >s207557553@gmail.com</a>
+                        or phone number: <a href='tel:923117907036' className="font-medium">03117907036</a>
+                    </p>
                 </section>
 
                 <footer className="pt-8 border-t border-white/5 text-slate-400 text-sm">
